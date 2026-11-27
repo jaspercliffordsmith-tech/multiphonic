@@ -208,6 +208,8 @@ h2 {
 
 /* Principals */
 .principal { padding: 48px 0; border-top: 1px solid var(--hairline); }
+.principal-head { display: flex; align-items: center; gap: 28px; margin-bottom: 8px; }
+.portrait { width: 128px; height: 128px; object-fit: cover; filter: grayscale(1); border: 1px solid var(--hairline); flex: none; }
 .principal h2 { font-size: 28px; }
 .principal .role { margin-bottom: 8px; }
 .services { margin-top: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px 24px; max-width: 640px; }
@@ -261,6 +263,8 @@ footer { border-top: 1px solid var(--hairline); padding: 44px 0 56px; margin-top
   .btn { text-align: center; }
   .logo-track { gap: 48px; }
   .logo-item { height: 34px; }
+  .principal-head { gap: 18px; }
+  .portrait { width: 84px; height: 84px; }
   .case-hero { padding-top: 56px; padding-bottom: 36px; }
   .case-hero h1 { font-size: 27px; }
   .case-hero .sub { font-size: 17px; }
