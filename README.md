@@ -16,7 +16,11 @@ contact.html                Contact
 work-green-room.html        Case study, The Green Room
 work-state-library.html     Case study, State Library of New South Wales
 work-vivid-sydney.html      Case study, Vivid Sydney
-work-cricketcon.html        Case study, CricketCon
+work-thinkable.html         Case study, the Gary Stevenson tour
+market-entry.html           Market entry offer and Algeria at 65
+sitemap.xml                 Page list for search engines; add new pages here
+robots.txt                  Points crawlers at the sitemap
+og-image.png                Share image used in link previews
 favicon.svg                 The Multiphonic M
 reveal.js                   Optional scroll reveal, pages work fully without it
 .nojekyll                   Tells GitHub Pages to serve files as they are
