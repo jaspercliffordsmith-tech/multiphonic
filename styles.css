@@ -225,10 +225,10 @@ h2 {
 }
 
 /* Not list */
-.not-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; margin-top: 36px; }
-.not-grid div { border-top: 1px solid var(--ink); padding-top: 16px; }
-.not-grid h3 { font-family: 'Jost', sans-serif; font-weight: 500; font-size: 17px; margin-bottom: 8px; }
-.not-grid p { color: var(--ink-soft); font-size: 15px; }
+.not-grid, .seg-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; margin-top: 36px; }
+.not-grid div, .seg-grid div { border-top: 1px solid var(--ink); padding-top: 16px; }
+.not-grid h3, .seg-grid h3 { font-family: 'Jost', sans-serif; font-weight: 500; font-size: 17px; margin-bottom: 8px; }
+.not-grid p, .seg-grid p { color: var(--ink-soft); font-size: 15px; }
 
 /* Contact */
 .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px; margin-top: 48px; max-width: 700px; }
@@ -269,4 +269,10 @@ footer { border-top: 1px solid var(--hairline); padding: 44px 0 56px; margin-top
   .case-hero h1 { font-size: 27px; }
   .case-hero .sub { font-size: 17px; }
   .stat-line { font-size: 18px; padding: 32px 0; }
+}
+
+/* Five nav items: stack and wrap before they collide with the wordmark */
+@media (max-width: 800px) {
+  .nav { flex-direction: column; gap: 18px; padding: 20px 0; }
+  nav.menu { flex-wrap: wrap; justify-content: center; gap: 12px 20px; }
 }
