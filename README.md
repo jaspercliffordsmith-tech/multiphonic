@@ -109,3 +109,4 @@ commit. The site rebuilds within a minute.
 - CricketCon is pre-launch: present tense, scope only, no claimed outcomes, and
   no government body, program or sponsor named.
 - Palette is monochrome ink on warm paper. No accent colour.
+- Analytics: the Cloudflare Web Analytics snippet sits just before `</body>` on every page. A new page needs it too, plus a line in `sitemap.xml`.
