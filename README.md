@@ -21,7 +21,10 @@ market-entry.html           Market entry offer and Algeria at 65
 sitemap.xml                 Page list for search engines; add new pages here
 robots.txt                  Points crawlers at the sitemap
 og-image.png                Share image used in link previews
-favicon.svg                 The Multiphonic M
+favicon.png                 The Multiphonic M, the icon every page links to
+favicon.ico                 Same icon, for browsers that ask for /favicon.ico
+apple-touch-icon.png        Same icon, for phone home screens
+favicon.svg                 Source drawing for the three icon files
 reveal.js                   Optional scroll reveal, pages work fully without it
 .nojekyll                   Tells GitHub Pages to serve files as they are
 README.md                   This file, not published
@@ -37,9 +40,11 @@ The two portraits are embedded directly inside `about.html` and
 files to load. The copies in `assets` are the source images, kept for future
 editing. If you delete `assets`, the site still displays correctly.
 
-The favicon is linked in the head of every page in two ways: embedded, and as
-`./favicon.svg` sitting beside the HTML files. Keep `favicon.svg` at the
-root next to `index.html`.
+The favicon is linked in the head of every page as `favicon.png`, with
+`apple-touch-icon.png` for phones. `favicon.ico` sits at the root for browsers
+that ask for it by default. All three are rendered from `favicon.svg`. Google
+Search does not list SVG among the favicon formats it accepts, so keep the PNG
+link and keep all four files at the root next to `index.html`.
 
 ## Relative paths
 
